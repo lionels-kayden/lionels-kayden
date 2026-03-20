@@ -1,16 +1,13 @@
-## Hi there 👋
+# Chào mọi người, mình là Nguyễn Quang Thắng! 👋
 
-<!--
-**lionels-kayden/lionels-kayden** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mình hiện đang là sinh viên năm nhất ngành Điện tử Viễn thông. Mình đam mê tìm hiểu về phần cứng và cách tối ưu hóa các hệ thống kỹ thuật.
 
-Here are some ideas to get you started:
+🎯 **Định hướng:** Analog Design (Thiết kế tương tự) và Digital Design / Verification(Thiết kế / Kiểm chứng mạch số).
+📚 **Đang tập trung học:** Python, MATLAB, Tư duy tính toán và các môn nền tảng khối ngành điện tử.
+💡 **Thích làm:** Tạo ra các công cụ tự động hóa giúp ích cho việc học tập và nghiên cứu.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+* **Ngôn ngữ:** Python, MATLAB
+* **Công cụ/API:** Gemini API, Phát triển Browser Extension
+
+📫 **Liên hệ với mình qua:** email: nguyenquangthang8827@gmail.com
