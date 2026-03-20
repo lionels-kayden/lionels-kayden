@@ -7,7 +7,7 @@ Mình hiện đang là sinh viên năm nhất ngành Điện tử Viễn thông.
 💡 **Thích làm:** Tạo ra các công cụ tự động hóa giúp ích cho việc học tập và nghiên cứu.
 
 ### 🛠 Tech Stack
-* **Ngôn ngữ:** Python, MATLAB
-* **Công cụ/API:** Gemini API, Phát triển Browser Extension
+* **Ngôn ngữ:** Python
+* **Công cụ/API:** Gemini API, Antigravity Manager Tool
 
 📫 **Liên hệ với mình qua:** email: nguyenquangthang8827@gmail.com
